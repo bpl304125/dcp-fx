@@ -1,0 +1,19 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.3",
+  "Category": "FX",
+  "Description": "DCP Magma Fluid VFX Project",
+  "Modules": [
+    {
+      "Name": "DCP_FX",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "Niagara",
+      "Enabled": true
+    }
+  ]
+}
